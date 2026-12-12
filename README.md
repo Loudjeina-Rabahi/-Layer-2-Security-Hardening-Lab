@@ -4,6 +4,7 @@
 ![CCNA](https://shields.io)
 ![Network Security](https://shields.io)
 
+
 ## 📋 Project Overview
 This lab simulates an enterprise access-layer network hardened against common Layer 2 attacks using Cisco IOS defense-in-depth best practices. Beyond baseline configuration, this project includes **offensive validation testing** using simulated rogue devices to verify that security controls actively detect, log, and mitigate unauthorized network activity.
 
