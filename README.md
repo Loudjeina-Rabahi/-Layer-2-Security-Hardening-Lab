@@ -60,8 +60,7 @@ To verify that all security controls functioned as intended, four simulated atta
   ![DHCP Snooping Proof](./images/test3_dhcpsnooping.png)
 
 ### 4. ARP Spoofing / Static IP Hijack (Dynamic ARP Inspection)
-* **Attack Vector:** Configured `Rogue-Laptop` on untrusted port `F0/3` with an unleased static IP (`192.168.20.99`) and attempted to ping the gateway (`192.168.20.1`).
-* **Result:** Because the IP-to-MAC mapping did not exist in the DHCP Snooping binding database, DAI intercepted and dropped the ARP requests (`%SW_DAI-4-DHCP_SNOOPING_DENY`).
+* **Security Control:** Configured Dynamic ARP Inspection (`ip arp inspection vlan 10,20`) with `GigabitEthernet0/1` set as the sole trusted uplink (`ip arp inspection trust`) and untrusted edge ports bound to the DHCP Snooping database (`DHCP Logging: Deny`).
 * **Verification Proof:**
   ![DAI Proof](./images/test4_dai.png)
 
