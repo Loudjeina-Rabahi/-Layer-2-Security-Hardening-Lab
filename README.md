@@ -1,8 +1,9 @@
 # 🛡️ Enterprise Layer 2 Switch Hardening & Attack Mitigation Lab
 
-![Cisco Packet Tracer](https://shields.io)
-![CCNA](https://shields.io)
-![Network Security](https://shields.io)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet%20Tracer-049FD9?style=for-the-badge)
+![CCNA](https://img.shields.io/badge/Certification-CCNA%202-1BA0D7?style=for-the-badge)
+![Network Security](https://img.shields.io/badge/Focus-Network%20Security-D9381E?style=for-the-badge)
+
 
 
 ## 📋 Project Overview
